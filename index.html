@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>로이의 라면가게</title>
+<meta name="claude:search" content="초등 1학년용 순서 알고리즘 게임. 주문표를 보고 카드를 차례대로 놓으면 로봇 요리사가 라면을 끓인다. 5분 동안 얼마나 버는지 겨룬다. 요리 게임, 코딩 게임, ramen shop coding game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button class="round" id="homeBtn" aria-label="첫 화면으로" title="첫 화면으로"></button>
+  <div id="sky" role="timer" aria-label="남은 장사 시간"><div class="bar"><i id="sun"></i></div><b id="left">5:00</b></div>
+  <div id="goal"></div>
+  <button class="round" id="helpBtn" aria-label="설명서" title="설명서"></button>
+  <button class="round" id="hintBtn" aria-label="힌트" title="힌트"></button>
+  <button class="round" id="soundBtn" aria-label="소리" title="소리"></button>
+</header>
+
+<main>
+  <section id="shop" aria-label="라면 가게">
+    <div class="awning"></div>
+    <div id="ticket"></div>
+    <p id="say" role="status"></p>
+    <div class="counter"></div>
+    <div id="guest"></div>
+    <div id="robot"></div>
+    <div id="clock" hidden><i class="hand"></i></div>
+    <button id="pot" aria-label="냄비 불 끄기" disabled></button>
+    <div id="pop" hidden></div>
+  </section>
+
+  <section id="desk" aria-label="순서 카드">
+    <div class="col box">
+      <h2>카드 상자</h2>
+      <div id="shelf"></div>
+    </div>
+    <div class="col recipe">
+      <h2>라면 순서</h2>
+      <div id="track"></div>
+      <div class="go">
+        <button class="btn" id="runBtn">시작</button>
+        <button class="btn plain" id="clearBtn">처음대로</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="home"></div>
+<div id="modal" hidden></div>
+
+<script src="art.js"></script>
+<script src="logic.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
