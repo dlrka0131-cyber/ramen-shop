@@ -194,3 +194,7 @@ li.over .card, li.over span { outline: 4px solid var(--go); }
 .sheet.first { max-width: min(960px, 116vh); } .how img { object-position: 50% 100%; }
 #pot { bottom: 11%; height: 47%; }
 @media (max-aspect-ratio: 3 / 2) { .post { left: calc(50% - 50vw + 1%); bottom: 16%; } }
+/* 손이 보이게: 식탁을 내리고, 동물과 로이는 손을 식탁 끝에 얹은 높이로 */
+#shop::before { bottom: 25.5%; } #shop .counter { height: 26%; }
+#guest { bottom: 23%; } #guest.many { bottom: 24%; } #guest { height: 43%; } #guest.many { height: 42%; }
+#robot { bottom: 22.8%; height: 57%; } #pot { bottom: 8.5%; }
