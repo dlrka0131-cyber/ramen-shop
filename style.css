@@ -109,9 +109,6 @@ li.over .card, li.over span { outline: 4px solid var(--go); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 #open { position: absolute; left: 40.86%; top: 84.14%; width: 18.28%; height: 12.27%; border-radius: 9% / 31%; background: url(img/home.webp) 50% 95.92% / 547.05% 815.3%; transition: transform .15s, box-shadow .15s; }
 #open:hover, #open:focus-visible { transform: scale(1.06); box-shadow: 0 0 0 calc(var(--w) * .002) #ffe08a, 0 calc(var(--w) * .004) calc(var(--w) * .009) rgba(60, 20, 10, .45); outline: 0; } #open:active { transform: scale(.98); }
-.post { position: absolute; left: 14.5%; bottom: 3%; width: 9.6%; height: 17%; font-size: calc(var(--w) * .0088); text-align: center; color: var(--ink); filter: drop-shadow(0 .3em .25em rgba(50, 25, 20, .4)); }
-.post::before { content: ''; position: absolute; left: 46%; width: 8%; top: 55%; bottom: 0; background: #8a5a35; border: .16em solid #5d3820; border-radius: .2em; }
-.post p { position: relative; background: linear-gradient(#efc48a, #dca566); border: .22em solid #7a4a2a; border-radius: .8em; padding: .45em .2em .6em; line-height: 1.25; } .post b { display: block; font-weight: 400; font-size: 1.55em; color: #a8301d; }
 .street-toys { position: absolute; left: 24.4%; bottom: 2.5%; height: 11.5%; display: flex; gap: calc(var(--w) * .002); } .street-toys svg { height: 100%; width: auto; aspect-ratio: 1; filter: drop-shadow(0 .3em .2em rgba(50, 25, 20, .45)); }
 .toys { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
 .toys button { background: #2a5b62; border-radius: 20px; padding: 14px 6px 12px; font-size: 18px; } .toys .toy { height: clamp(64px, 14vh, 110px); margin: 0 auto 8px; background: #fff; border-radius: 16px; padding: 6px; aspect-ratio: 1; width: auto; }
@@ -193,7 +190,6 @@ li.over .card, li.over span { outline: 4px solid var(--go); }
 .pay { gap: 1.5cqh 1.5cqw; max-width: none; } .pay .won { width: 18cqw; height: 13cqh; font-size: clamp(15px, 2.8cqw, 25px); } .pay:has(:nth-child(3)) .won { width: 17cqw; height: 10.5cqh; }
 .sheet.first { max-width: min(960px, 116vh); } .how img { object-position: 50% 100%; }
 #pot { bottom: 11%; height: 47%; }
-@media (max-aspect-ratio: 3 / 2) { .post { left: calc(50% - 50vw + 1%); bottom: 16%; } }
 /* 손이 보이게: 식탁을 내리고, 동물과 로이는 손을 식탁 끝에 얹은 높이로 */
 #shop::before { bottom: 25.5%; } #shop .counter { height: 26%; }
 #guest { bottom: 23%; } #guest.many { bottom: 24%; } #guest { height: 43%; } #guest.many { height: 42%; }

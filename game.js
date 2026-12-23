@@ -325,7 +325,6 @@ $('helpBtn').onclick = () => manual(false);
 function goHome() {
   rid++; stopCook(); running = busy = open = false; $('home').hidden = false; $('modal').hidden = true; drawTime();
   $('home').innerHTML = `<div class="street"><h1 class="sr">${TITLE}</h1><button id="open" aria-label="장사 시작"></button>
-    ${save.best ? `<div class="post"><p>최고 기록<b>${won(save.best)}</b></p></div>` : ''}
     <div class="street-toys">${save.toys.map(toyArt).join('')}</div></div>`;
   $('open').onclick = () => manual(true);
 }
