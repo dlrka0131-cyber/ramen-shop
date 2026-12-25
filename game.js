@@ -46,7 +46,7 @@ function drawTime() {
 }
 function drawTop() {
   $('goal').innerHTML = `<b>${won(sold)}</b><span>${sold}그릇</span>`;
-  $('homeBtn').innerHTML = ui('home'); $('helpBtn').innerHTML = ui('help'); $('hintBtn').innerHTML = ui('hint'); $('soundBtn').innerHTML = ui(save.muted ? 'off' : 'on');
+  $('homeBtn').innerHTML = `${ui('home')}<span>처음으로</span>`; $('helpBtn').innerHTML = ui('help'); $('hintBtn').innerHTML = ui('hint'); $('soundBtn').innerHTML = ui(save.muted ? 'off' : 'on');
 }
 function drawTicket() {
   const g = G(), names = g.tops.map(word).join(g.seq ? ' → ' : ' + ');

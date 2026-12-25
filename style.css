@@ -194,3 +194,5 @@ li.over .card, li.over span { outline: 4px solid var(--go); }
 #shop::before { bottom: 25.5%; } #shop .counter { height: 26%; }
 #guest { bottom: 23%; } #guest.many { bottom: 24%; } #guest { height: 43%; } #guest.many { height: 42%; }
 #robot { bottom: 22.8%; height: 57%; } #pot { bottom: 8.5%; }
+/* 처음으로 단추: 집 그림 + 글자 */
+#homeBtn { width: auto; border-radius: 24px; padding: 9px 18px 11px 12px; display: flex; align-items: center; gap: 7px; font-size: 20px; white-space: nowrap; } #homeBtn svg { width: 28px; height: 28px; flex: none; }
